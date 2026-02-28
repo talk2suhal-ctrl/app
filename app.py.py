@@ -7,12 +7,9 @@ Original file is located at
     https://colab.research.google.com/drive/1pKIRgeGmiOAgpoD1ZVOsfGhwwaczz1Kt
 """
 
-!pip install streamlit
-!pip install pyngrok
-!pip install biopython
 
 # Commented out IPython magic to ensure Python compatibility.
-# %%writefile app.py
+
 # from IPython.utils.text import py3compat
 # import streamlit as st
 # import pandas as pd
